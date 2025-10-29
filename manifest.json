@@ -1,0 +1,29 @@
+{
+    "name": "Carlos Jimenez Carrera",
+    "short_name": "PWA_CJ",
+    "description": "Esta pagina muestra el funcionamiento",
+    "start_url": "./index.html?utm_source=web_app_manifest",
+    "display": "standalone",
+    "theme_color": "#5c3737",
+    "background_color": "#5c3737",
+    "orientation": "portrait",
+    "scope": "./",
+    "lang": "es-MX",
+    "icons": [
+        {
+            "src": "img/theOfficeGood-1024x1024.png",
+            "sizes": "1024x1024",
+            "type": "image/png"
+        },
+        {
+            "src": "img/theOfficeGood-32x32.png",
+            "sizes": "32x32",
+            "type": "image/png"
+        },
+        {
+            "src": "img/theOfficeGood-16x16.png",
+            "sizes": "16x16",
+            "type": "image/png"
+        }
+    ]
+}
